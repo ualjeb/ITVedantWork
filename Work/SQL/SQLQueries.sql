@@ -271,6 +271,8 @@ delete from def where D_A = 11 ;
 
 select * from def ;
 
+delete from def;
+
 rollback ;
 
 commit;
